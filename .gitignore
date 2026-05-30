@@ -1,0 +1,24 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.venv/
+venv/
+ENV/
+env/
+
+# Sensitive files / credentials
+.env
+
+# Playwright & Chrome Profiles
+.playwright_session/
+playwright_chrome_profile/
+
+# Media files
+*.mp4
+
+# OS metadata
+.DS_Store
+Thumbs.db
